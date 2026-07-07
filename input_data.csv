@@ -1,0 +1,6 @@
+Date,Product,Sales,Region
+2026-01-01,widget A, 100 ,North
+01/02/2026,WIDGET a,,north
+2026-01-03,Widget B,250,south
+2026-01-04,widget a,150,East
+,,100,West
